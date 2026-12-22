@@ -63,6 +63,13 @@ pub struct BwrapConfinementStatus {
     pub detail: String,
 }
 
+#[path = "native_proof.rs"]
+mod native_proof;
+#[path = "native_proof_link.rs"]
+mod native_proof_link;
+pub use native_proof::{DeltaProof, NativeProof, execute_native_proof};
+pub use native_proof_link::{CatalogLaunch, launch_catalog_proof};
+
 impl BwrapLauncher {
     /// Creates a boot-configured launcher. Paths are authority supplied, never request supplied.
     #[must_use]
@@ -409,7 +416,7 @@ impl ReadOnlyTreeLimits {
     }
 }
 
-#[cfg(test)]
+#[cfg(any(test, feature = "test-support"))]
 mod tests {
     use super::*;
     use sim_lib_exec::{
@@ -456,9 +463,11 @@ mod tests {
     }
     #[test]
     fn missing_bwrap_refuses_before_dispatch() {
+        // A regular executable cannot contain a child program.
+        let executable = std::env::current_exe().expect("test executable");
         let launcher = BwrapLauncher::new(
-            "/definitely/missing/bwrap".into(),
-            "/usr/bin/prlimit".into(),
+            executable.join("bwrap"),
+            executable,
             BTreeMap::new(),
             BTreeMap::new(),
         );
@@ -489,7 +498,7 @@ mod tests {
             BTreeMap::from([(ProgramRef::new("tool").unwrap(), executable)]),
             BTreeMap::from([("input".into(), PathBuf::from("/tmp"))]),
         );
-        let hostile = "$(cat /etc/shadow); nc 127.0.0.1 1";
+        let hostile = "$(printf first); printf second";
         let request = SandboxRequest::new(
             ProgramRef::new("tool").unwrap(),
             vec![ArgAtom::new(hostile).unwrap()],

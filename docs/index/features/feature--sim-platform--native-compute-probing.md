@@ -230,7 +230,7 @@ fn probe_adapter(
     Ok(WgpuAdapterRuntime::new(probe, device, queue))
 }
 
-#[cfg(test)]
+#[cfg(any(test, feature = "test-support"))]
 mod tests {
     use super::*;
     use sim_lib_compute_cuda::ComputeCudaLib;

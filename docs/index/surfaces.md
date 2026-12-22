@@ -64,11 +64,13 @@
 | `cli/sim-mcp-server` | `cli` | `crate/sim-mcp-server` |
 | `cli/sim-nest` | `cli` | `crate/sim-nest` |
 | `cli/sim-platform-model` | `cli` | `crate/sim-platform-model` |
+| `cli/sim-platform-ubuntu-pc` | `cli` | `crate/sim-platform-ubuntu-pc` |
 | `cli/sim-platform-web-shell` | `cli` | `crate/sim-platform-web-shell` |
 | `cli/sim-roadmap-refine-recipe-certified-descent` | `cli` | `crate/sim-roadmap-refine-recipe-certified-descent` |
 | `cli/sim-run` | `cli` | `crate/sim-run` |
 | `cli/sim-shape-recipe-exact-bool-shape` | `cli` | `crate/sim-shape-recipe-exact-bool-shape` |
 | `cli/sim-shape-recipe-shape-grammar-contract` | `cli` | `crate/sim-shape-recipe-shape-grammar-contract` |
+| `cli/sim-ubuntu-catalog-worker` | `cli` | `crate/sim-platform-ubuntu-pc` |
 | `cli/sim-web-shell` | `cli` | `crate/sim-platform-web-shell` |
 | `cli/simdoc` | `cli` | `crate/simdoc` |
 | `cli/study` | `cli` | `crate/sim-lib-study` |

@@ -7,11 +7,11 @@ The SIM Index is the generated constellation graph for public source facts, feat
 | Row family | Count |
 | --- | ---: |
 | Subjects | 909 |
-| Anchors | 37779 |
-| Surfaces | 282 |
-| Specimens | 1526 |
+| Anchors | 38048 |
+| Surfaces | 284 |
+| Specimens | 1541 |
 | Features | 440 |
-| Routes | 282 |
+| Routes | 283 |
 | Edges | 1343 |
 
 | Page | Focus |

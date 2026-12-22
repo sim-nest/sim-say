@@ -29,8 +29,13 @@ Load open qualified projectors and expose pure project, diff, why, compose, read
 - `anchor/export/sim-lib-world/model/mirror/sim-private`
 - `anchor/export/sim-lib-world/model/registry/checksum/sim-kernel`
 - `anchor/export/sim-lib-world/model/snapshot`
+- `anchor/export/sim-lib-world/registry/cache`
+- `anchor/export/sim-lib-world/registry/cache/index.crates.io-test`
 - `anchor/export/sim-lib-world/registry/checksum/sim-kernel`
 - `anchor/export/sim-lib-world/registry/index`
+- `anchor/export/sim-lib-world/registry/src`
+- `anchor/export/sim-lib-world/registry/src/index.crates.io-test`
+- `anchor/export/sim-lib-world/registry/src/other-index`
 - `anchor/export/sim-lib-world/shape/check-receipt`
 - `anchor/export/sim-lib-world/shape/check-result`
 - `anchor/export/sim-lib-world/shape/other`
