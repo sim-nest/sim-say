@@ -715,8 +715,10 @@
 | `specimen` | `shape` | crates/sim-conformance-packs/src/packs/work.rs |
 | `specimen` | `shape` | crates/sim-conformance-packs/src/projection_authority.rs |
 | `specimen` | `shape` | crates/sim-conformance-packs/src/projection_compiler_review.rs |
-| `specimen` | `shape` | crates/sim-conformance-packs/src/projection_native_admission.rs |
+| `specimen` | `shape` | crates/sim-conformance-packs/src/projection_compiler_review/receipt.rs |
+| `specimen` | `shape` | crates/sim-conformance-packs/src/projection_native_admission/exchange.rs |
 | `specimen` | `shape` | crates/sim-conformance-packs/src/projection_source_review.rs |
+| `specimen` | `shape` | crates/sim-conformance-packs/src/projection_source_review/receipt.rs |
 | `specimen` | `shape` | crates/sim-conformance-packs/tests/authoring_record.rs |
 | `specimen` | `shape` | crates/sim-conformance-packs/tests/bootstrap_packs/nv12_06.rs |
 | `specimen` | `shape` | crates/sim-conformance/tests/shape_grammar.rs |
@@ -830,6 +832,7 @@
 | `specimen` | `shape` | crates/sim-lib-view/src/universal_tests.rs |
 | `specimen` | `shape` | crates/sim-lib-world/src/tests.rs |
 | `specimen` | `shape` | crates/sim-mutual-projection/src/tests.rs |
+| `specimen` | `shape` | crates/sim-platform-ubuntu-pc/src/native_acceptance_verifier/tests/refusal.rs |
 | `specimen` | `shape` | crates/sim-relation-core/tests/domain_and_rows.rs |
 | `specimen` | `shape` | crates/sim-relation-schema/tests/schema_contract.rs |
 | `specimen` | `shape` | crates/sim-relation-shape/src/tests.rs |
@@ -837,6 +840,7 @@
 | `specimen` | `shape` | crates/sim-run/tests/native_dynamic_repl.rs |
 | `specimen` | `shape` | crates/sim-site-estate-command/src/lib.rs |
 | `specimen` | `shape` | crates/sim-study-core/tests/study_contract.rs |
+| `specimen` | `shape` | crates/sim-table-fs/tests/host_dir_port.rs |
 | `specimen` | `shape` | crates/sim-value/src/tests.rs |
 | `specimen` | `shape` | crates/sim-work-core/tests/packet_contract.rs |
 | `specimen` | `shape` | crates/simdoc/src/repo_contract/exclusion_witness_tests.rs |

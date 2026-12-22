@@ -10,7 +10,15 @@ Provide explicit desktop and headless Ubuntu Cards over bounded Linux mechanics,
 
 ## Anchors
 
+- `anchor/cli/sim-platform-ubuntu-pc`
 - `anchor/crate/sim-platform-ubuntu-pc`
+- `anchor/export/sim-platform-ubuntu-pc/packet/installed-job-test`
+- `anchor/export/sim-platform-ubuntu-pc/packet/test`
+
+## Surfaces
+
+- `cli/sim-platform-ubuntu-pc`
+- `cli/sim-ubuntu-catalog-worker`
 
 ## Specimens
 
