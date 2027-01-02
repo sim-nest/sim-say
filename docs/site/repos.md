@@ -22,7 +22,7 @@
 | [sim-office](../repos/sim-office.md) | `caae75ecb2216d4365a364159f79056a4fbaeb68` | [JSON](../contracts/sim-office/repo-contract.json) |
 | [sim-physics](../repos/sim-physics.md) | `bf6cd7d04024f003ca0928d13682a6ba163b7761` | [JSON](../contracts/sim-physics/repo-contract.json) |
 | [sim-platform](../repos/sim-platform.md) | `6f72e7405d47578867130408d739d162984340fe` | [JSON](../contracts/sim-platform/repo-contract.json) |
-| [sim-run](../repos/sim-run.md) | `2d9cbfe23aa476d09769de5ddf26e7cc302c40da` | [JSON](../contracts/sim-run/repo-contract.json) |
+| [sim-run](../repos/sim-run.md) | `e4de790393ecd3c7e09478f2e5c6f7295bd9e17e` | [JSON](../contracts/sim-run/repo-contract.json) |
 | [sim-runtime](../repos/sim-runtime.md) | `c1695c12b9e4b771c8c8beb881ab3ca7236b52e7` | [JSON](../contracts/sim-runtime/repo-contract.json) |
 | [sim-sdk](../repos/sim-sdk.md) | `353c6c5c0b395d2dab5d7ed5b24495e848948558` | [JSON](../contracts/sim-sdk/repo-contract.json) |
 | [sim-shape](../repos/sim-shape.md) | `159083d4deb8701e4891e5c769edb1514fbcf4f5` | [JSON](../contracts/sim-shape/repo-contract.json) |

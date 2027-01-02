@@ -365,6 +365,7 @@ piece gives you.
 
 ### surface
 
+- **sim-cli-core** -- Give command libraries and their dispatcher one shared naming agreement without pulling a bootloader into every command library.
 - **sim-lib-hotload** -- Structured offline sandboxed native library builds for SIM.
 - **sim-lib-index** -- sim-lib-index lets the SIM command answer what exists, where it lives, and which examples prove it.
 - **sim-lib-repl** -- The interactive prompt where you type a line and SIM answers back.
@@ -375,6 +376,7 @@ piece gives you.
 - **sim-conformance** -- the runnable checklist that proves SIM actually behaves the way its architecture promises.
 - **sim-conformance-packs** -- Run named SIM conformance checks over explicit facts and receive exact, reproducible evidence identities.
 - **sim-nest** -- the single starting point a developer adds to reach every part of the SIM runtime.
+- **sim-projection-admission-protocol** -- Bind each message between a projection producer and its parent to the admission attempt they share.
 - **sim-codec-odf** -- LibreOffice files can carry local office documents without hiding what falls outside the portable model.
 - **sim-codec-ooxml** -- Office file packages can move through SIM without hiding what the portable model cannot keep.
 - **sim-lib-deck** -- presentation content stays portable before it enters a slide file or hosted editor.
@@ -392,6 +394,13 @@ piece gives you.
 - **sim-site-libreoffice** -- LibreOffice automation stays optional, permissioned, and outside the runtime process.
 - **sim-site-msgraph** -- Microsoft Graph documents can enter SIM through a modeled-first office site.
 - **sim-site-sharepoint** -- SharePoint lists and drive folders become reviewable SIM office records.
+
+### tooling
+
+- **sim-check-pack** -- Invoke an exact native SIM conformance pack without serializing the checker owner's authority.
+- **sim-check-pack-ubuntu-pc** -- Turn only a platform owner's verified Ubuntu native evidence into the exact conformance-pack input the checker accepts, or refuse atomically and name what is missing.
+- **sim-check-pack-xtask** -- Run a native SIM conformance-pack check as its own isolated command, without pulling checker dependencies into the shared xtask build.
+- **simdoc** -- Regenerate and check a repository's generated documentation from a toolchain and dependency closure that is verified byte for byte before it runs.
 
 ### web
 
@@ -1377,7 +1386,7 @@ layered SIM settings stay inspectable because every source becomes the same tabl
 
 Keep every conformance claim tied to its exact owner, subject, scope, evidence, and revocation authority.
 
-`sim-conformance-core` gives systems a durable vocabulary for declaring who owns a rule, which checks may judge it, and what a passing result actually covers. It keeps design activation separate from delivered behavior, prevents narrow evidence from being reused as a broader claim, and detects circular support before work begins. Exact identities make repeated checks comparable while preserving the difference between semantic meaning and stored bytes.
+`sim-conformance-core` gives systems a durable vocabulary for declaring who owns a rule, which checks may judge it, and what a passing result actually covers. It keeps design activation separate from delivered behavior, prevents narrow evidence from being reused as a broader claim, and detects circular support before work begins. Canonical owner-issued revocation sets bind the exact source, checker, subject, implementation, pack, policy, and head; missing decisions fail closed, and fresh lookup observations make post-issue revocation effective without invalidating unrelated current receipts. Exact identities make repeated checks comparable while preserving the difference between semantic meaning and stored bytes.
 
 #### sim-cookbook
 
@@ -2459,6 +2468,12 @@ The crate gives SIM one narrow place to find and open the VITURE glasses SDK at 
 
 ### sim-run
 
+#### sim-cli-core
+
+Give command libraries and their dispatcher one shared naming agreement without pulling a bootloader into every command library.
+
+A command needs a name that its dispatcher recognizes. This library supplies that agreement as plain data, so independently built commands describe their entry points consistently. Describing a command does not start it, load its implementation, open a connection, or reserve a device. The description stays separate from the runtime that decides whether it can actually be called.
+
 #### sim-lib-hotload
 
 Structured offline sandboxed native library builds for SIM.
@@ -2481,7 +2496,7 @@ This is the loadable back-and-forth prompt for SIM. You type one line, the syste
 
 The `sim` program you launch from a terminal to start a SIM session.
 
-This is the small starting program that turns the SIM system on. You run one command, `sim`, and it reads the options you type, then hands control to whatever behavior you asked for. The program itself stays thin on purpose: it bakes in no language surface and no built-in tricks. It simply understands how to bring a library to life and pass your request along. You choose what gets loaded from the outside, so the same starting program serves many jobs. It stays quiet and honest: when you ask for something it cannot find, it tells you plainly instead of guessing. Think of it as the front door to everything else in the system. For semantic inspection, `sim world project`, `diff`, and `why` load the read-only world library through that same door.
+This is the small starting program that turns the SIM system on. You run one command, `sim`, and it reads the options you type, then hands control to whatever behavior you asked for. The program itself stays thin on purpose: it bakes in no language surface and no built-in tricks. It simply understands how to bring a library to life and pass your request along. You choose what gets loaded from the outside, so the same starting program serves many jobs. It stays quiet and honest: when you ask for something it cannot find, it tells you plainly instead of guessing. Think of it as the front door to everything else in the system. For semantic inspection, `sim world project`, `diff`, and `why` load the read-only world library through that same door. For a local work plan, status with the four content identities prints one stable line. That line names the outcome, the execution, the conduct, the model choice, the proof catalog, the runner generation, whether the journal was acknowledged, and the detail. A missing identity stops before any line is written. For one later change to an exported record, the world command prints one stable line. An independent change names a portable close, no further convergence, and no further delivery. That line leaves the seal unclaimed. A construction specimen, a warm checkout, or a reboot claim prints a gap line instead.
 
 #### sim-run-core
 
@@ -2507,7 +2522,7 @@ This is the terminal face of SIM. It takes a scene the system wants to show and 
 
 It remembers what a calculation read and names exactly which semantic facts can affect a conclusion.
 
-This crate lets a runtime component register named queries, read other queries from inside a query frame, and record external observations such as missing names, directory listings, policy revisions, or backend epochs. The engine keeps reverse dependency edges, invalidates dependents deterministically, and reuses memoized values when dependency stamps and fingerprints still match. It also owns open semantic projection. A loaded provider receives only a Shape-checked immutable selection of canonical facts. Admission binds the exact provider code and policy through either reviewed native source plus dependencies or a closed deterministic Wasm universe. Semantic digests exclude diagnostic envelopes, while federated owner graphs return exact invalidation and causal paths. Explicit logical path, glob, and ignore rules reject host path aliases. The stage-one closure assay compares D1-D6 predictions with an independently frozen oracle. Each report states its declared-conclusion denominator, exact affected and unaffected sets, explanation paths, semantic journal delta, and predicted work starts without executing proof or claiming receipt reuse. Failed rows emit a canonical bounded repair set; a third unchanged failure requires an architecture review and maintainer direction before a higher rung can open.
+This crate lets a runtime component register named queries, read other queries from inside a query frame, and record external observations such as missing names, directory listings, policy revisions, or backend epochs. The engine keeps reverse dependency edges, invalidates dependents deterministically, and reuses memoized values when dependency stamps and fingerprints still match. It also owns open semantic projection. A loaded provider receives only a Shape-checked immutable selection of canonical facts. Admission binds the exact provider code and policy through either reviewed native source plus dependencies or a closed deterministic Wasm universe. Semantic digests exclude diagnostic envelopes, while federated owner graphs return exact invalidation and causal paths. Explicit logical path, glob, and ignore rules reject host path aliases. The stage-one closure assay compares D1-D6 predictions with an independently frozen oracle. Each report states its declared-conclusion denominator, exact affected and unaffected sets, explanation paths, semantic journal delta, and declared starts without executing proof or claiming receipt reuse. Failed rows emit a canonical bounded repair set; a third unchanged failure requires an architecture review and maintainer direction before a higher rung can open.
 
 #### sim-lib-binding
 
@@ -2725,13 +2740,19 @@ This is the executable test suite that holds the whole runtime to its stated con
 
 Run named SIM conformance checks over explicit facts and receive exact, reproducible evidence identities.
 
-`sim-conformance-packs` provides a public catalog of checkers for retirement guards, semantic identity, scoped ownership, architecture boundaries, work packets, durable operation recovery, exact local command effects, artifact facets, qualified semantic projection, disclosure scoping, the read-only world product, measured query latency, and release claims. Every invocation names its checker, scope, subject, input facts, implementation identity, and result. The checkers observe only the facts supplied by the caller, so the same accepted input yields the same passing-result identity on every host. The catalog also exposes narrow ports for checking packet and facet implementations owned by other crates. Unsupported checker names and scopes fail closed with typed errors. The crate performs no process execution, repository mutation, network access, or receipt storage.
+`sim-conformance-packs` provides a public catalog of checkers for retirement guards, semantic identity, scoped ownership, architecture boundaries, work packets, durable operation recovery, exact local command effects, artifact facets, qualified semantic projection, predicted-closure sensitivity, disclosure scoping, the read-only world product, measured query latency, and release claims. Every invocation names its checker, scope, subject, input facts, implementation identity, and result. The checkers observe only the facts supplied by the caller, so the same accepted input yields the same passing-result identity on every host. The predicted-closure scope accepts the stage-one D1-D6 measurement only when the independent oracle, explicit denominators, exact affected sets, mutation coverage, no-work rows, and bounded third-epoch repair stop all hold. It records that proof did not run and that no receipt-reuse result was claimed. The catalog also exposes narrow ports for checking packet and facet implementations owned by other crates. Its checker identity binds the actual source and build inputs rather than trusting the package version, and its `operation/local` owner snapshots issue explicit subject-level current or revoked decisions; omitted subjects remain unknown. Unsupported checker names and scopes fail closed with typed errors. The crate performs no process execution, repository mutation, network access, or receipt storage.
 
 #### sim-nest
 
 the single starting point a developer adds to reach every part of the SIM runtime.
 
 This is the one-stop crate you depend on to work with SIM. Instead of hunting down and wiring together the kernel, the codecs, the number domains, the list and table backends, and the behavior libraries one by one, you add this single package and get them all through a tidy set of named modules. It ships the installer that boots a working runtime and the authoring helpers for writing functions, classes, macros, and shapes. You pick how much of the system you want through named feature groups, starting from a small default and widening as your needs grow. It is the front door: the place newcomers begin and the surface everything else hangs behind.
+
+#### sim-projection-admission-protocol
+
+Bind each message between a projection producer and its parent to the admission attempt they share.
+
+The crate defines the messages a parent and child exchange while establishing a projection session. The parent's offer identifies the implementation, the complete set of inputs, the expected capture and the selected policies. The child can report the composition it observes from its loaded factory through a visitor. The protocol carries content identities across the exchange so both sides can compare the offered and observed inputs.
 
 ### sim-shape
 
@@ -2932,6 +2953,32 @@ It gives SIM a focused glasses route for VITURE hardware. The crate advertises a
 A local wrist bridge turns watch exports into SIM worn events without cloud accounts.
 
 The crate gives SIM one watch provider surface for four local routes: Linux BLE, a phone relay, a Zepp companion bridge, and file imports. Each route speaks the same worn-event shape and accepts the same notification, haptic, face, alarm, and privacy commands, so a watch integration can swap transport without changing the rest of the stream host. It also gives test and CI runs a clean hardware-free path. Synthetic imports and scripted link samples produce stable event sequences, while the stub route says plainly that no device is available.
+
+### sim-tooling
+
+#### sim-check-pack
+
+Invoke an exact native SIM conformance pack without serializing the checker owner's authority.
+
+`sim-check-pack` is the narrow code adapter between a boot-selected checker owner and the public conformance-pack implementation. It binds the native call, the sealed subject and input closure, every independently identified support member, both exact build graphs, and bootstrap grade, then returns the SDK's opaque live-owner-qualified result.
+
+#### sim-check-pack-ubuntu-pc
+
+Turn only a platform owner's verified Ubuntu native evidence into the exact conformance-pack input the checker accepts, or refuse atomically and name what is missing.
+
+`sim-check-pack-ubuntu-pc` is the narrow composition between the platform owner's opaque native-acceptance corpus and `sim-check-pack`'s neutral `operation/local` checker adapter. It classifies the roles the platform owner has actually established and derives the canonical evidence, and every support identity, only from contributing acceptance identities, their verified platform bindings, and the exact producer and checker build inputs. It cannot parse a native log, execute a job, issue currentness, or accept a caller-authored fact or support identity.
+
+#### sim-check-pack-xtask
+
+Run a native SIM conformance-pack check as its own isolated command, without pulling checker dependencies into the shared xtask build.
+
+`sim-check-pack-xtask` is the command-line front door to `sim-check-pack`, built as a separate binary so the checker's own dependency graph (the conformance-pack implementations, the kernel it exercises) never has to be resolved or compiled as part of the shared `xtask` tool that every other repository task uses.
+
+#### simdoc
+
+Regenerate and check a repository's generated documentation from a toolchain and dependency closure that is verified byte for byte before it runs.
+
+`simdoc` is the one engine that produces a SIM repository's generated documentation lanes: the repo contract, the crate catalog, the validation matrix, the SIM Index fragment, and the rendered API docs. It runs from its own resolver root, with its own committed lock, so its own build never shares a dependency graph with the repository it documents. Before it runs, it checks its source, its lock, and the exact toolchain against a digest the repository commits, and it refuses to start if any of them differ.
 
 ### sim-web
 
