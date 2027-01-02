@@ -1,6 +1,6 @@
 # sim-audio-daw
 
-Published commit: `e0dd7959f61828d4f08abe6b70f8fcc9c1ea10a3`.
+Published commit: `8d393791b4adf142a8defe19757d1453e273d4f8`.
 
 ## Crates
 

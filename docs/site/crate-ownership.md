@@ -328,7 +328,6 @@
 | `sim-platform-linux` | [sim-platform](../repos/sim-platform.md) |
 | `sim-platform-macos` | [sim-platform](../repos/sim-platform.md) |
 | `sim-platform-midi` | [sim-platform](../repos/sim-platform.md) |
-| `sim-platform-ubuntu-projection` | [sim-platform](../repos/sim-platform.md) |
 | `sim-platform-ubuntu-pc` | [sim-platform](../repos/sim-platform.md) |
 | `sim-platform-ubuntu-rpi` | [sim-platform](../repos/sim-platform.md) |
 | `sim-platform-wasi` | [sim-platform](../repos/sim-platform.md) |
@@ -345,8 +344,6 @@
 | `sim-lib-repl` | [sim-run](../repos/sim-run.md) |
 | `sim-view-tty` | [sim-run](../repos/sim-run.md) |
 | `sim-lib-hotload` | [sim-run](../repos/sim-run.md) |
-| `sim-projection-admission` | [sim-run](../repos/sim-run.md) |
-| `sim-world-runner` | [sim-run](../repos/sim-run.md) |
 | `sim-incremental-core` | [sim-runtime](../repos/sim-runtime.md) |
 | `sim-lib-incremental` | [sim-runtime](../repos/sim-runtime.md) |
 | `sim-lib-binding` | [sim-runtime](../repos/sim-runtime.md) |

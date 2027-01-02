@@ -1,6 +1,6 @@
 # sim-music
 
-Published commit: `2764f10d204b43b66a8d1f7e7e2e7bd8a413a365`.
+Published commit: `58c5ef9591d28c2ee2565fd61d37839955ce8b12`.
 
 ## Crates
 

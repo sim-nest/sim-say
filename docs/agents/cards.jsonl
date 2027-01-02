@@ -698,6 +698,8 @@
 {"card": {"id": "cookbook/stream-host", "kind": "cookbook-recipe", "owner": "sim-lib-stream-host", "summary": "Host backend inventory, callback queues, fake devices, and cassettes."}, "repo": "sim-stream-host"}
 {"card": {"id": "registry/catalog", "kind": "browse-registry", "owner": "workspace", "summary": "registry catalog browse card"}, "repo": "sim-stream-host"}
 {"card": {"id": "browse/catalog", "kind": "browse-root", "owner": "workspace", "summary": "root browse catalog"}, "repo": "sim-tooling"}
+{"card": {"id": "cookbook/check-pack", "kind": "cookbook-recipe", "owner": "sim-check-pack", "summary": "Invoke one exact native checker binding under live owner authority."}, "repo": "sim-tooling"}
+{"card": {"id": "cookbook/ubuntu-operation-local-corpus", "kind": "cookbook-recipe", "owner": "sim-check-pack-ubuntu-pc", "summary": "Compose exact native evidence without caller-authored truth or authority."}, "repo": "sim-tooling"}
 {"card": {"id": "registry/catalog", "kind": "browse-registry", "owner": "workspace", "summary": "registry catalog browse card"}, "repo": "sim-tooling"}
 {"card": {"id": "browse/catalog", "kind": "browse-root", "owner": "workspace", "summary": "root browse catalog"}, "repo": "sim-web"}
 {"card": {"id": "cookbook/intent", "kind": "cookbook-recipe", "owner": "sim-lib-intent", "summary": "Gesture and operator intent values for checked UI edits."}, "repo": "sim-web"}

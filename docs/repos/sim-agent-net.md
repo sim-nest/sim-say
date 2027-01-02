@@ -1,6 +1,6 @@
 # sim-agent-net
 
-Published commit: `f1f3c83dcc9f34a48b6f7305f40b8247dfecb6d9`.
+Published commit: `ac5ddda94930168baf78d912240596d20e33e636`.
 
 ## Crates
 

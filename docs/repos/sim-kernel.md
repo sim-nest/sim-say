@@ -1,6 +1,6 @@
 # sim-kernel
 
-Published commit: `754f5392ff6d55751fb0160f4994508b85b1617c`.
+Published commit: `3c8bce05eeded49d4dd081e0c9db86b94f480fa8`.
 
 ## Crates
 

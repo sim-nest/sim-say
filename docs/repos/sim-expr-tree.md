@@ -1,6 +1,6 @@
 # sim-expr-tree
 
-Published commit: `fd676dafee17fd1aa3df7027c15f1ef6f0c77724`.
+Published commit: `bbe69104b8032f24b5ce7efa27db3bd648b5788b`.
 
 ## Crates
 

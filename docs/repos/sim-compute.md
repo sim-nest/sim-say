@@ -1,6 +1,6 @@
 # sim-compute
 
-Published commit: `c1245f2ed4c145b1feffbe2aa29da3de376acc08`.
+Published commit: `3548acfd347018afa8aaaf6f078c8519a55457b2`.
 
 ## Crates
 

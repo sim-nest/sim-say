@@ -1,6 +1,6 @@
 # sim-platform
 
-Published commit: `bcfe0423fa50d276a26a3649b61ef6e16e969130`.
+Published commit: `6f72e7405d47578867130408d739d162984340fe`.
 
 ## Crates
 
@@ -18,7 +18,6 @@ Published commit: `bcfe0423fa50d276a26a3649b61ef6e16e969130`.
 - `sim-platform-linux`
 - `sim-platform-macos`
 - `sim-platform-midi`
-- `sim-platform-ubuntu-projection`
 - `sim-platform-ubuntu-pc`
 - `sim-platform-ubuntu-rpi`
 - `sim-platform-wasi`

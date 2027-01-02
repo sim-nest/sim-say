@@ -1,6 +1,6 @@
 # sim-construction
 
-Published commit: `287b720e9537898d90e1da8afffd4014ccb5e107`.
+Published commit: `fdb39e34ede165c1e261f518e56a338fc5a3ab33`.
 
 ## Crates
 

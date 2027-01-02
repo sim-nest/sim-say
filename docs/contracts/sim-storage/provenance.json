@@ -1,28 +1,42 @@
 {
   "api_docs": "target/doc/",
-  "generated_by": "cargo run -p xtask -- simdoc",
-  "generation_timestamp": "2026-07-16T00:13:38+02:00",
+  "execution": {
+    "executable": {
+      "lock_sha256": "de3cf584352514646909797b8454326e8ba4d3d90bf87ed7c3592ae971073678",
+      "package": "simdoc",
+      "source_sha256": "948b6397ad839653ec700158f6e7cb3a948d5a752647e835914891f5cbeff652",
+      "version": "0.1.0"
+    },
+    "operation": "repo-contract --repo .",
+    "resolver": null,
+    "toolchain": {
+      "cargo": {
+        "commit_hash": "30a34c6821b57de0aaec83a901aca39f88f6778c",
+        "release": "1.96.0"
+      },
+      "rustc": {
+        "commit_hash": "ac68faa20c58cbccd01ee7208bf3b6e93a7d7f96",
+        "release": "1.96.0"
+      }
+    }
+  },
+  "generation_timestamp": "2026-11-26T05:58:40+01:00",
   "generator": "xtask repo-contract v1",
-  "git_commit": "4e2022b41cd4b175b91248703c44c2f797f95611",
+  "git_commit": "22c2a2d6cdd1ea42f1a41e0bbe3e9dbd4bdc5ecf",
+  "regeneration_command": "cargo run -p xtask -- simdoc",
   "repo": "sim-storage",
   "schema": "sim.provenance.v1",
-  "source_commit": "4e2022b41cd4b175b91248703c44c2f797f95611",
+  "source_commit": "22c2a2d6cdd1ea42f1a41e0bbe3e9dbd4bdc5ecf",
   "source_remote": "https://github.com/sim-nest/sim-storage",
   "validation_commands": [
-    "cargo fmt --all --check",
-    "cargo test",
-    "cargo clippy --all-targets -- -D warnings",
-    "cargo doc --no-deps",
-    "cargo run -p xtask -- simdoc --check",
-    "cargo run -p xtask -- check-file-sizes",
-    "cargo run -p xtask -- repo-contract --check --repo .",
-    "cargo run -p xtask -- validation-matrix --check --repo .",
-    "cargo run -p xtask -- crate-catalog --check --repo ."
+    "cargo run -p xtask -- simdoc --check"
   ],
-  "workspace_hash": "cb0a6fcff4c4c752",
+  "workspace_hash": "1d4a86f4c9fd34e4",
   "workspace_hash_algorithm": "fnv1a64",
-  "workspace_hash_input_count": 136,
+  "workspace_hash_input_count": 144,
   "workspace_hash_inputs": [
+    ".github/workflows/authorship.yml",
+    ".github/workflows/ci.yml",
     "Cargo.toml",
     "crates/sim-artifact-facet/Cargo.toml",
     "crates/sim-artifact-facet/recipes/01-basics/pure-three-way/recipe.toml",
@@ -88,9 +102,14 @@
     "crates/sim-relation-site/src/sqlite_locator_tests.rs",
     "crates/sim-relation-site/src/tests.rs",
     "crates/sim-storage-port/Cargo.toml",
+    "crates/sim-storage-port/src/cancel.rs",
     "crates/sim-storage-port/src/commit.rs",
+    "crates/sim-storage-port/src/entry.rs",
+    "crates/sim-storage-port/src/error.rs",
+    "crates/sim-storage-port/src/exchange.rs",
     "crates/sim-storage-port/src/lib.rs",
     "crates/sim-storage-port/src/observation.rs",
+    "crates/sim-storage-port/src/port.rs",
     "crates/sim-table-db/Cargo.toml",
     "crates/sim-table-db/src/capabilities.rs",
     "crates/sim-table-db/src/citizen.rs",
@@ -158,6 +177,7 @@
     "crates/sim-table-sealed/src/table.rs",
     "crates/sim-table-sealed/src/tests.rs",
     "features.toml",
-    "xtask/Cargo.toml"
+    "xtask/Cargo.toml",
+    "xtask/src/main.rs"
   ]
 }

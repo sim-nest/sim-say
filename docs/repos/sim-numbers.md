@@ -1,6 +1,6 @@
 # sim-numbers
 
-Published commit: `7ab63cc7a4ac778bedc5e22a7e1eb9bcd887651c`.
+Published commit: `450dd3c6aba721b481e3276d418ffe63b4b29643`.
 
 ## Crates
 

@@ -1,6 +1,6 @@
 # sim-office
 
-Published commit: `10663a1c9e31d14de2a7fd167043dc30e8f2a14a`.
+Published commit: `caae75ecb2216d4365a364159f79056a4fbaeb68`.
 
 ## Crates
 

@@ -1,6 +1,6 @@
 # sim-discrete
 
-Published commit: `891783a1a385959059be11a8ff63af8559c4a831`.
+Published commit: `1b3144a4d317ee22c71160bf8d5048508896295c`.
 
 ## Crates
 

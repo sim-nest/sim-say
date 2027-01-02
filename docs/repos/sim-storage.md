@@ -1,6 +1,6 @@
 # sim-storage
 
-Published commit: `bd08bc0402fcf8f3947596b1264c6383449bfb93`.
+Published commit: `7e3b3f9731711a6946f67aeacffadd23b8b78e3a`.
 
 ## Crates
 

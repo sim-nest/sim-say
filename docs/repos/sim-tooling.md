@@ -1,6 +1,6 @@
 # sim-tooling
 
-Published commit: `7a278351acbe1ff617c7ef30869d93fb4a3bca76`.
+Published commit: `e40ad34a82c5cf2bb692a168ebd57e9f5c50849c`.
 
 ## Crates
 

@@ -1,6 +1,6 @@
 # sim-foundation
 
-Published commit: `3aecd926edd8a2c1e6170033eb9ae2aa906011b9`.
+Published commit: `b8cf64025f2d6769cb78c8ad1b029f0b4fae0476`.
 
 ## Crates
 

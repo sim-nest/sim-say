@@ -1,6 +1,6 @@
 # sim-stream
 
-Published commit: `a33a6c1a9966d4754f76b22846017f60836639d1`.
+Published commit: `b6c8f823a1473b5efc9fda3df028867f3959cf5e`.
 
 ## Crates
 

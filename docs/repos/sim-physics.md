@@ -1,6 +1,6 @@
 # sim-physics
 
-Published commit: `c1ed8faab6b61672adbd2e97ec824e43c9cf7c95`.
+Published commit: `bf6cd7d04024f003ca0928d13682a6ba163b7761`.
 
 ## Crates
 

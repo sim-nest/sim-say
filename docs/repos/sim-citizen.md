@@ -1,6 +1,6 @@
 # sim-citizen
 
-Published commit: `27c5a7465e701ef93aca96dee193a42f5c80a61d`.
+Published commit: `2fe5c7e11f93ece6cd08f864cac26e1c0a8a1acb`.
 
 ## Crates
 
