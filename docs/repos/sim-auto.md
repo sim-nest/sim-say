@@ -1,6 +1,6 @@
 # sim-auto
 
-Published commit: `559a44c84a8009d617781abb846264a7a706afa9`.
+Published commit: `33bf2ecc58d6783bbfa1bdd9993a5f8e2957e58e`.
 
 ## Crates
 

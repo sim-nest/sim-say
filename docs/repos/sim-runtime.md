@@ -1,6 +1,6 @@
 # sim-runtime
 
-Published commit: `a33a6157d79dbc6450d5f8447812b58e888477ce`.
+Published commit: `c1695c12b9e4b771c8c8beb881ab3ca7236b52e7`.
 
 ## Crates
 

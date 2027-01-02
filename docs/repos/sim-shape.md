@@ -1,6 +1,6 @@
 # sim-shape
 
-Published commit: `26ce4ba7c0b2a7c7d6825c3a7f060a8f52fd5587`.
+Published commit: `159083d4deb8701e4891e5c769edb1514fbcf4f5`.
 
 ## Crates
 

@@ -1,6 +1,6 @@
 # sim-ledger
 
-Published commit: `a3b7d23ebb16d36b161e86ed578bcdbb9a051f7c`.
+Published commit: `635b1d38d2cdc995da5e33f7544bf96b796081fd`.
 
 ## Crates
 

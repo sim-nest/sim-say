@@ -1,6 +1,6 @@
 # sim-interference
 
-Published commit: `24cf3318e688b0278358e95e480099ad82f7eade`.
+Published commit: `ee048fe683bc89474390424fc4176822fcb542a8`.
 
 ## Crates
 

@@ -1,6 +1,6 @@
 # sim-run
 
-Published commit: `54d278b40dfd985e3b7181511606cf8ecd049a2d`.
+Published commit: `2d9cbfe23aa476d09769de5ddf26e7cc302c40da`.
 
 ## Crates
 
@@ -12,8 +12,6 @@ Published commit: `54d278b40dfd985e3b7181511606cf8ecd049a2d`.
 - `sim-lib-repl`
 - `sim-view-tty`
 - `sim-lib-hotload`
-- `sim-projection-admission`
-- `sim-world-runner`
 
 ## Contracts
 

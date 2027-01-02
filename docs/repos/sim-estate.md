@@ -1,6 +1,6 @@
 # sim-estate
 
-Published commit: `322e6007bd1b9332ded6bf2dc6bc2b32c32212bb`.
+Published commit: `6319c0363e70713a927922564305efa88aa3cf73`.
 
 ## Crates
 

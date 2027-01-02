@@ -1,6 +1,6 @@
 # sim-codecs
 
-Published commit: `d76b69c8fb5b05c4565c9e2ca76e0e41a6ba69b0`.
+Published commit: `8f08ffc6548086be125602fb29e467beda7e6198`.
 
 ## Crates
 

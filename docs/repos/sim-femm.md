@@ -1,6 +1,6 @@
 # sim-femm
 
-Published commit: `dcc1205664cb74fc77aab7d62ae650cd2c0ac759`.
+Published commit: `611b6929560d94c4fd389b3b1c97ff645e61594b`.
 
 ## Crates
 

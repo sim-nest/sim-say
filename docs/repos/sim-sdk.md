@@ -1,6 +1,6 @@
 # sim-sdk
 
-Published commit: `99271932672ebf6044509fc056a7daa1c436c37d`.
+Published commit: `353c6c5c0b395d2dab5d7ed5b24495e848948558`.
 
 ## Crates
 

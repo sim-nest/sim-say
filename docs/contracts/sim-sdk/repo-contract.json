@@ -3317,6 +3317,81 @@
       "version": 0
     }
   ],
+  "contract_exclusions": [
+    {
+      "class": "recipe-fixture",
+      "consumer": "recipes/hotload/public-generation-loop/recipe.toml",
+      "manifests": [
+        "recipes/hotload/public-generation-loop/generation-a/Cargo.toml"
+      ],
+      "path": "recipes/hotload/public-generation-loop/generation-a",
+      "reason": "The hotload generation recipe builds this unpublished input fixture."
+    },
+    {
+      "class": "recipe-fixture",
+      "consumer": "recipes/hotload/public-generation-loop/recipe.toml",
+      "manifests": [
+        "recipes/hotload/public-generation-loop/generation-b/Cargo.toml"
+      ],
+      "path": "recipes/hotload/public-generation-loop/generation-b",
+      "reason": "The hotload generation recipe builds this unpublished input fixture."
+    },
+    {
+      "class": "test-fixture",
+      "consumer": "tests/contract_fixtures.rs",
+      "manifests": [
+        "tests/proc-macro-ui/invalid-shape/Cargo.toml",
+        "tests/proc-macro-ui/missing-constructor/Cargo.toml"
+      ],
+      "path": "tests/proc-macro-ui",
+      "reason": "Compile-fail shape fixtures live here and stay unpublished."
+    },
+    {
+      "class": "test-fixture",
+      "consumer": "tests/contract_fixtures.rs",
+      "manifests": [
+        "tests/native-abi-ui/borrow-to-destroy/Cargo.toml"
+      ],
+      "path": "tests/native-abi-ui",
+      "reason": "The native ABI compile-fail fixture lives here and stays unpublished."
+    },
+    {
+      "class": "test-fixture",
+      "consumer": "tests/contract_fixtures.rs",
+      "manifests": [
+        "tests/native-plugin/Cargo.toml"
+      ],
+      "path": "tests/native-plugin",
+      "reason": "The native plugin fixture crate lives here and stays unpublished."
+    },
+    {
+      "class": "test-fixture",
+      "consumer": "tests/contract_fixtures.rs",
+      "manifests": [
+        "tests/first-light-focused/Cargo.toml"
+      ],
+      "path": "tests/first-light-focused",
+      "reason": "The first-light focused harness lives here and stays unpublished."
+    },
+    {
+      "class": "test-fixture",
+      "consumer": "tests/contract_fixtures.rs",
+      "manifests": [
+        "tests/memo-acceptance-focused/Cargo.toml"
+      ],
+      "path": "tests/memo-acceptance-focused",
+      "reason": "The memo acceptance focused harness lives here and stays unpublished."
+    },
+    {
+      "class": "test-fixture",
+      "consumer": "tests/contract_fixtures.rs",
+      "manifests": [
+        "tests/reversible-product-focused/Cargo.toml"
+      ],
+      "path": "tests/reversible-product-focused",
+      "reason": "The reversible product focused harness lives here and stays unpublished."
+    }
+  ],
   "generator": "xtask repo-contract v1",
   "group_count": 1,
   "group_order": [
@@ -3327,12 +3402,13 @@
       "sim-conformance",
       "sim-conformance-packs",
       "sim-nest",
+      "sim-projection-admission-protocol",
       "xtask"
     ]
   },
   "non_citizen_exemption_count": 0,
   "non_citizen_exemptions": [],
-  "package_count": 4,
+  "package_count": 5,
   "packages": [
     {
       "crate_name": "sim_conformance",
@@ -3484,7 +3560,13 @@
       "crate_name": "sim_conformance_packs",
       "dependencies": [],
       "description": "Public neutral conformance packs and bootstrap checkers for SIM.",
-      "features": [],
+      "features": [
+        {
+          "edges": [],
+          "name": "external-resolver-lock",
+          "workspace_edges": []
+        }
+      ],
       "group": "workspace",
       "manifest": "crates/sim-conformance-packs/Cargo.toml",
       "name": "sim-conformance-packs",
@@ -3514,8 +3596,138 @@
           "kind": [
             "test"
           ],
+          "name": "authoring_record",
+          "src": "crates/sim-conformance-packs/tests/authoring_record.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
           "name": "bootstrap_packs",
           "src": "crates/sim-conformance-packs/tests/bootstrap_packs.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "delivery_record",
+          "src": "crates/sim-conformance-packs/tests/delivery_record.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "portability_consumer_seams",
+          "src": "crates/sim-conformance-packs/tests/portability_consumer_seams.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "portability_foreign",
+          "src": "crates/sim-conformance-packs/tests/portability_foreign.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "portable_executor_scopes",
+          "src": "crates/sim-conformance-packs/tests/portable_executor_scopes.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "portable_observations",
+          "src": "crates/sim-conformance-packs/tests/portable_observations.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "product_commands",
+          "src": "crates/sim-conformance-packs/tests/product_commands.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "product_compose_record",
+          "src": "crates/sim-conformance-packs/tests/product_compose_record.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "product_converge_record",
+          "src": "crates/sim-conformance-packs/tests/product_converge_record.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "product_install_record",
+          "src": "crates/sim-conformance-packs/tests/product_install_record.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "product_land_record",
+          "src": "crates/sim-conformance-packs/tests/product_land_record.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "product_load",
+          "src": "crates/sim-conformance-packs/tests/product_load.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "product_query",
+          "src": "crates/sim-conformance-packs/tests/product_query.rs"
         },
         {
           "crate_types": [
@@ -3534,8 +3746,158 @@
           "kind": [
             "test"
           ],
+          "name": "release_converge",
+          "src": "crates/sim-conformance-packs/tests/release_converge.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "release_evidence",
+          "src": "crates/sim-conformance-packs/tests/release_evidence.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "release_fixed",
+          "src": "crates/sim-conformance-packs/tests/release_fixed.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "release_foreign",
+          "src": "crates/sim-conformance-packs/tests/release_foreign.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "release_land",
+          "src": "crates/sim-conformance-packs/tests/release_land.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "release_nv12_27",
+          "src": "crates/sim-conformance-packs/tests/release_nv12_27.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "release_nv12_28",
+          "src": "crates/sim-conformance-packs/tests/release_nv12_28.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "release_observe",
+          "src": "crates/sim-conformance-packs/tests/release_observe.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "release_plan",
+          "src": "crates/sim-conformance-packs/tests/release_plan.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "release_prove",
+          "src": "crates/sim-conformance-packs/tests/release_prove.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "release_schedule",
+          "src": "crates/sim-conformance-packs/tests/release_schedule.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "release_seal",
+          "src": "crates/sim-conformance-packs/tests/release_seal.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "release_transact",
+          "src": "crates/sim-conformance-packs/tests/release_transact.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
           "name": "revocation_policy",
           "src": "crates/sim-conformance-packs/tests/revocation_policy.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "shared_bytes_r47",
+          "src": "crates/sim-conformance-packs/tests/shared_bytes_r47.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "succession_cold",
+          "src": "crates/sim-conformance-packs/tests/succession_cold.rs"
         },
         {
           "crate_types": [
@@ -6808,6 +7170,16 @@
           "kind": [
             "test"
           ],
+          "name": "contract_fixtures",
+          "src": "tests/contract_fixtures.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
           "name": "conversational_instrument_adoption",
           "src": "tests/conversational_instrument_adoption.rs"
         },
@@ -6960,6 +7332,16 @@
           ],
           "name": "native_dynamic",
           "src": "tests/native_dynamic.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
+          "name": "physics_facade",
+          "src": "tests/physics_facade.rs"
         },
         {
           "crate_types": [
@@ -7198,6 +7580,16 @@
           "kind": [
             "test"
           ],
+          "name": "source_authority",
+          "src": "tests/source_authority.rs"
+        },
+        {
+          "crate_types": [
+            "bin"
+          ],
+          "kind": [
+            "test"
+          ],
           "name": "typescript_notation",
           "src": "tests/typescript_notation.rs"
         },
@@ -7284,6 +7676,33 @@
       ]
     },
     {
+      "crate_name": "sim_projection_admission_protocol",
+      "dependencies": [],
+      "description": "Canonical dependency-light child protocol for native SIM projection admission.",
+      "features": [],
+      "group": "workspace",
+      "manifest": "crates/sim-projection-admission-protocol/Cargo.toml",
+      "name": "sim-projection-admission-protocol",
+      "publish": "true",
+      "root": "crates/sim-projection-admission-protocol",
+      "rustdoc_summary": "Canonical child protocol for native projection admission.",
+      "target_kinds": [
+        "lib"
+      ],
+      "targets": [
+        {
+          "crate_types": [
+            "lib"
+          ],
+          "kind": [
+            "lib"
+          ],
+          "name": "sim_projection_admission_protocol",
+          "src": "crates/sim-projection-admission-protocol/src/lib.rs"
+        }
+      ]
+    },
+    {
       "crate_name": "xtask",
       "dependencies": [],
       "description": "SIM workspace package for xtask.",
@@ -7313,29 +7732,43 @@
   ],
   "provenance": {
     "api_docs": "target/doc/",
-    "generated_by": "cargo run -p xtask -- simdoc",
-    "generation_timestamp": "2026-07-19T07:28:29+02:00",
+    "execution": {
+      "executable": {
+        "lock_sha256": "de3cf584352514646909797b8454326e8ba4d3d90bf87ed7c3592ae971073678",
+        "package": "simdoc",
+        "source_sha256": "948b6397ad839653ec700158f6e7cb3a948d5a752647e835914891f5cbeff652",
+        "version": "0.1.0"
+      },
+      "operation": "repo-contract --repo .",
+      "resolver": null,
+      "toolchain": {
+        "cargo": {
+          "commit_hash": "30a34c6821b57de0aaec83a901aca39f88f6778c",
+          "release": "1.96.0"
+        },
+        "rustc": {
+          "commit_hash": "ac68faa20c58cbccd01ee7208bf3b6e93a7d7f96",
+          "release": "1.96.0"
+        }
+      }
+    },
+    "generation_timestamp": "2027-01-02T05:14:56+01:00",
     "generator": "xtask repo-contract v1",
-    "git_commit": "559bb4ab05c6d63a747eab23718576d7b8ffaf3f",
+    "git_commit": "8190d5a66197d4e5f58f64c6271f309b78d8096a",
+    "regeneration_command": "cargo run -p xtask -- simdoc",
     "repo": "sim-sdk",
     "schema": "sim.provenance.v1",
-    "source_commit": "559bb4ab05c6d63a747eab23718576d7b8ffaf3f",
+    "source_commit": "8190d5a66197d4e5f58f64c6271f309b78d8096a",
     "source_remote": "https://github.com/sim-nest/sim-sdk",
     "validation_commands": [
-      "cargo fmt --all --check",
-      "cargo test",
-      "cargo clippy --all-targets -- -D warnings",
-      "cargo doc --no-deps",
-      "cargo run -p xtask -- simdoc --check",
-      "cargo run -p xtask -- check-file-sizes",
-      "cargo run -p xtask -- repo-contract --check --repo .",
-      "cargo run -p xtask -- validation-matrix --check --repo .",
-      "cargo run -p xtask -- crate-catalog --check --repo ."
+      "cargo run -p xtask -- simdoc --check"
     ],
-    "workspace_hash": "d883cbc16e64d686",
+    "workspace_hash": "213802606c754723",
     "workspace_hash_algorithm": "fnv1a64",
-    "workspace_hash_input_count": 342,
+    "workspace_hash_input_count": 567,
     "workspace_hash_inputs": [
+      ".github/workflows/authorship.yml",
+      ".github/workflows/ci.yml",
       "Cargo.toml",
       "crates/sim-conformance/Cargo.toml",
       "crates/sim-conformance/recipes/01-basics/run-contract/recipe.toml",
@@ -7374,39 +7807,205 @@
       "crates/sim-conformance-packs/build.rs",
       "crates/sim-conformance-packs/recipes/01-basics/bootstrap-pack/recipe.toml",
       "crates/sim-conformance-packs/recipes/book.toml",
+      "crates/sim-conformance-packs/src/authority/live.rs",
       "crates/sim-conformance-packs/src/authority.rs",
       "crates/sim-conformance-packs/src/catalog.rs",
+      "crates/sim-conformance-packs/src/catalog_table.rs",
+      "crates/sim-conformance-packs/src/executor.rs",
+      "crates/sim-conformance-packs/src/executor_freeze.rs",
+      "crates/sim-conformance-packs/src/executor_scope.rs",
+      "crates/sim-conformance-packs/src/executor_support.rs",
       "crates/sim-conformance-packs/src/harness.rs",
+      "crates/sim-conformance-packs/src/hot_noop.rs",
       "crates/sim-conformance-packs/src/lib.rs",
+      "crates/sim-conformance-packs/src/packs/advice_verify.rs",
       "crates/sim-conformance-packs/src/packs/authoring.rs",
+      "crates/sim-conformance-packs/src/packs/authoring_execute.rs",
       "crates/sim-conformance-packs/src/packs/boundary.rs",
       "crates/sim-conformance-packs/src/packs/closure.rs",
+      "crates/sim-conformance-packs/src/packs/completion_claim.rs",
+      "crates/sim-conformance-packs/src/packs/completion_claim_tests.rs",
+      "crates/sim-conformance-packs/src/packs/consumer_seam_cases.rs",
+      "crates/sim-conformance-packs/src/packs/consumer_seams.rs",
       "crates/sim-conformance-packs/src/packs/control.rs",
       "crates/sim-conformance-packs/src/packs/convergence.rs",
       "crates/sim-conformance-packs/src/packs/delivery.rs",
+      "crates/sim-conformance-packs/src/packs/delivery_execute.rs",
       "crates/sim-conformance-packs/src/packs/disclosure.rs",
       "crates/sim-conformance-packs/src/packs/drive.rs",
       "crates/sim-conformance-packs/src/packs/evidence.rs",
+      "crates/sim-conformance-packs/src/packs/evidence_domains.rs",
+      "crates/sim-conformance-packs/src/packs/evidence_domains_tests.rs",
+      "crates/sim-conformance-packs/src/packs/evidence_effects.rs",
+      "crates/sim-conformance-packs/src/packs/evidence_effects_tests.rs",
+      "crates/sim-conformance-packs/src/packs/evidence_grades.rs",
+      "crates/sim-conformance-packs/src/packs/evidence_grades_tests.rs",
       "crates/sim-conformance-packs/src/packs/facet.rs",
+      "crates/sim-conformance-packs/src/packs/facet_transaction.rs",
       "crates/sim-conformance-packs/src/packs/identity.rs",
+      "crates/sim-conformance-packs/src/packs/identity_constructors.rs",
+      "crates/sim-conformance-packs/src/packs/identity_constructors_tests.rs",
       "crates/sim-conformance-packs/src/packs/journal.rs",
       "crates/sim-conformance-packs/src/packs/mod.rs",
       "crates/sim-conformance-packs/src/packs/operation.rs",
       "crates/sim-conformance-packs/src/packs/ownership.rs",
+      "crates/sim-conformance-packs/src/packs/ownership_surfaces.rs",
+      "crates/sim-conformance-packs/src/packs/ownership_surfaces_tests.rs",
       "crates/sim-conformance-packs/src/packs/portability.rs",
       "crates/sim-conformance-packs/src/packs/product.rs",
+      "crates/sim-conformance-packs/src/packs/product_command.rs",
+      "crates/sim-conformance-packs/src/packs/product_compose.rs",
+      "crates/sim-conformance-packs/src/packs/product_converge.rs",
+      "crates/sim-conformance-packs/src/packs/product_install.rs",
+      "crates/sim-conformance-packs/src/packs/product_land.rs",
+      "crates/sim-conformance-packs/src/packs/product_load.rs",
+      "crates/sim-conformance-packs/src/packs/product_load_parse.rs",
+      "crates/sim-conformance-packs/src/packs/product_query.rs",
       "crates/sim-conformance-packs/src/packs/release.rs",
+      "crates/sim-conformance-packs/src/packs/release_binding.rs",
+      "crates/sim-conformance-packs/src/packs/release_binding_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_boot.rs",
+      "crates/sim-conformance-packs/src/packs/release_boot_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_brochure.rs",
+      "crates/sim-conformance-packs/src/packs/release_brochure_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_closure.rs",
+      "crates/sim-conformance-packs/src/packs/release_cold.rs",
+      "crates/sim-conformance-packs/src/packs/release_cold_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_command.rs",
+      "crates/sim-conformance-packs/src/packs/release_consumers.rs",
+      "crates/sim-conformance-packs/src/packs/release_consumers_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_converge.rs",
+      "crates/sim-conformance-packs/src/packs/release_converge_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_evidence.rs",
+      "crates/sim-conformance-packs/src/packs/release_facet.rs",
+      "crates/sim-conformance-packs/src/packs/release_facet_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_fixed.rs",
+      "crates/sim-conformance-packs/src/packs/release_foreign.rs",
+      "crates/sim-conformance-packs/src/packs/release_index.rs",
+      "crates/sim-conformance-packs/src/packs/release_index_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_journal.rs",
+      "crates/sim-conformance-packs/src/packs/release_land.rs",
+      "crates/sim-conformance-packs/src/packs/release_negatives.rs",
+      "crates/sim-conformance-packs/src/packs/release_negatives_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_neutral.rs",
+      "crates/sim-conformance-packs/src/packs/release_neutral_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_observe.rs",
+      "crates/sim-conformance-packs/src/packs/release_observed.rs",
+      "crates/sim-conformance-packs/src/packs/release_observed_read.rs",
+      "crates/sim-conformance-packs/src/packs/release_observed_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_plan.rs",
+      "crates/sim-conformance-packs/src/packs/release_postimage.rs",
+      "crates/sim-conformance-packs/src/packs/release_projection_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_prove.rs",
+      "crates/sim-conformance-packs/src/packs/release_prove_record.rs",
+      "crates/sim-conformance-packs/src/packs/release_receipt.rs",
+      "crates/sim-conformance-packs/src/packs/release_recipe.rs",
+      "crates/sim-conformance-packs/src/packs/release_recipe_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_replay.rs",
+      "crates/sim-conformance-packs/src/packs/release_replay_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_retirement.rs",
+      "crates/sim-conformance-packs/src/packs/release_retirement_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_roadmap.rs",
+      "crates/sim-conformance-packs/src/packs/release_roadmap_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_roundtrip.rs",
+      "crates/sim-conformance-packs/src/packs/release_roundtrip_ground.rs",
+      "crates/sim-conformance-packs/src/packs/release_roundtrip_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_route.rs",
+      "crates/sim-conformance-packs/src/packs/release_route_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_schedule.rs",
+      "crates/sim-conformance-packs/src/packs/release_seal.rs",
+      "crates/sim-conformance-packs/src/packs/release_seams.rs",
+      "crates/sim-conformance-packs/src/packs/release_seams_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_selection.rs",
+      "crates/sim-conformance-packs/src/packs/release_selection_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_source.rs",
+      "crates/sim-conformance-packs/src/packs/release_source_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_stage.rs",
+      "crates/sim-conformance-packs/src/packs/release_stage_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_transact.rs",
+      "crates/sim-conformance-packs/src/packs/release_transfer.rs",
+      "crates/sim-conformance-packs/src/packs/release_transfer_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_universe.rs",
+      "crates/sim-conformance-packs/src/packs/release_universe_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_validation.rs",
+      "crates/sim-conformance-packs/src/packs/release_validation_tests.rs",
+      "crates/sim-conformance-packs/src/packs/release_worktree.rs",
+      "crates/sim-conformance-packs/src/packs/release_worktree_tests.rs",
       "crates/sim-conformance-packs/src/packs/retirement.rs",
+      "crates/sim-conformance-packs/src/packs/retirement_closures.rs",
+      "crates/sim-conformance-packs/src/packs/retirement_closures_tests.rs",
       "crates/sim-conformance-packs/src/packs/source.rs",
       "crates/sim-conformance-packs/src/packs/succession.rs",
+      "crates/sim-conformance-packs/src/packs/succession_fresh.rs",
+      "crates/sim-conformance-packs/src/packs/succession_fresh_tests.rs",
+      "crates/sim-conformance-packs/src/packs/succession_record.rs",
       "crates/sim-conformance-packs/src/packs/work.rs",
+      "crates/sim-conformance-packs/src/progress_note.rs",
+      "crates/sim-conformance-packs/src/projection_authority/qualification.rs",
+      "crates/sim-conformance-packs/src/projection_authority/session.rs",
+      "crates/sim-conformance-packs/src/projection_authority.rs",
+      "crates/sim-conformance-packs/src/projection_authority_tests.rs",
+      "crates/sim-conformance-packs/src/projection_compiler_review/json_fields.rs",
+      "crates/sim-conformance-packs/src/projection_compiler_review/receipt.rs",
+      "crates/sim-conformance-packs/src/projection_compiler_review/report.rs",
+      "crates/sim-conformance-packs/src/projection_compiler_review/routes.rs",
+      "crates/sim-conformance-packs/src/projection_compiler_review.rs",
+      "crates/sim-conformance-packs/src/projection_compiler_review_tests.rs",
+      "crates/sim-conformance-packs/src/projection_native_admission/exchange.rs",
+      "crates/sim-conformance-packs/src/projection_native_admission.rs",
+      "crates/sim-conformance-packs/src/projection_source_review/inputs.rs",
+      "crates/sim-conformance-packs/src/projection_source_review/receipt.rs",
+      "crates/sim-conformance-packs/src/projection_source_review.rs",
+      "crates/sim-conformance-packs/src/projection_source_review_tests.rs",
       "crates/sim-conformance-packs/src/revocation.rs",
+      "crates/sim-conformance-packs/src/source_invoke.rs",
+      "crates/sim-conformance-packs/tests/authoring_record.rs",
       "crates/sim-conformance-packs/tests/bootstrap_packs/nv12_05.rs",
       "crates/sim-conformance-packs/tests/bootstrap_packs/nv12_06.rs",
+      "crates/sim-conformance-packs/tests/bootstrap_packs/nv12_07.rs",
       "crates/sim-conformance-packs/tests/bootstrap_packs.rs",
+      "crates/sim-conformance-packs/tests/delivery_record.rs",
+      "crates/sim-conformance-packs/tests/portability_consumer_seams.rs",
+      "crates/sim-conformance-packs/tests/portability_foreign.rs",
+      "crates/sim-conformance-packs/tests/portable_executor_scopes.rs",
+      "crates/sim-conformance-packs/tests/portable_observations.rs",
+      "crates/sim-conformance-packs/tests/product_commands.rs",
+      "crates/sim-conformance-packs/tests/product_compose_record.rs",
+      "crates/sim-conformance-packs/tests/product_converge_record.rs",
+      "crates/sim-conformance-packs/tests/product_install_record.rs",
+      "crates/sim-conformance-packs/tests/product_land_record.rs",
+      "crates/sim-conformance-packs/tests/product_load.rs",
+      "crates/sim-conformance-packs/tests/product_query.rs",
       "crates/sim-conformance-packs/tests/projection_reference.rs",
+      "crates/sim-conformance-packs/tests/release_converge.rs",
+      "crates/sim-conformance-packs/tests/release_evidence.rs",
+      "crates/sim-conformance-packs/tests/release_fixed.rs",
+      "crates/sim-conformance-packs/tests/release_foreign.rs",
+      "crates/sim-conformance-packs/tests/release_land.rs",
+      "crates/sim-conformance-packs/tests/release_nv12_27.rs",
+      "crates/sim-conformance-packs/tests/release_nv12_28.rs",
+      "crates/sim-conformance-packs/tests/release_observe.rs",
+      "crates/sim-conformance-packs/tests/release_plan.rs",
+      "crates/sim-conformance-packs/tests/release_prove.rs",
+      "crates/sim-conformance-packs/tests/release_schedule.rs",
+      "crates/sim-conformance-packs/tests/release_seal.rs",
+      "crates/sim-conformance-packs/tests/release_transact.rs",
       "crates/sim-conformance-packs/tests/revocation_policy.rs",
+      "crates/sim-conformance-packs/tests/shared_bytes_r47.rs",
+      "crates/sim-conformance-packs/tests/succession_cold.rs",
+      "crates/sim-projection-admission-protocol/Cargo.toml",
+      "crates/sim-projection-admission-protocol/src/activation.rs",
+      "crates/sim-projection-admission-protocol/src/evidence.rs",
+      "crates/sim-projection-admission-protocol/src/lib.rs",
+      "crates/sim-projection-admission-protocol/src/offer.rs",
+      "crates/sim-projection-admission-protocol/src/portable.rs",
+      "crates/sim-projection-admission-protocol/src/session.rs",
+      "crates/sim-projection-admission-protocol/src/tests.rs",
+      "crates/sim-projection-admission-protocol/src/wire.rs",
       "docs/generated/citizens.md",
+      "examples/codec_roundtrip.rs",
+      "examples/jvm_lambda_interop.rs",
+      "examples/repl.rs",
       "features.toml",
       "recipes/01-basics/boot-runtime/recipe.toml",
       "recipes/atelier/expedition-first-light/recipe.toml",
@@ -7670,14 +8269,71 @@
       "src/study.rs",
       "src/study_facade_tests.rs",
       "src/web_search.rs",
+      "tests/agent_conduct_exports.rs",
+      "tests/characterization.rs",
+      "tests/citizen.rs",
+      "tests/cli_surface.rs",
+      "tests/continuity_exports.rs",
+      "tests/contract_fixtures.rs",
+      "tests/conversational_instrument_adoption.rs",
+      "tests/cookbook.rs",
+      "tests/cross_repo_contracts.rs",
+      "tests/direct_surfaces.rs",
+      "tests/exceptions_facade.rs",
+      "tests/expedition_first_light.rs",
+      "tests/expr_tree_features.rs",
+      "tests/facade_aliases.rs",
       "tests/first-light-focused/Cargo.toml",
+      "tests/genai_feature_bundles.rs",
+      "tests/gpu_math_feature_bundles.rs",
+      "tests/hotload_generation.rs",
+      "tests/interference_feature_bundles.rs",
+      "tests/javascript.rs",
+      "tests/jvm_exports.rs",
       "tests/memo-acceptance-focused/Cargo.toml",
+      "tests/memo_acceptance.rs",
       "tests/native-abi-ui/borrow-to-destroy/Cargo.toml",
       "tests/native-plugin/Cargo.toml",
+      "tests/native_dynamic.rs",
+      "tests/physics_facade.rs",
+      "tests/platform_exports.rs",
       "tests/proc-macro-ui/invalid-shape/Cargo.toml",
       "tests/proc-macro-ui/missing-constructor/Cargo.toml",
+      "tests/proc_macro_compile_fail.rs",
+      "tests/proc_macros.rs",
+      "tests/provider_facade.rs",
+      "tests/python.rs",
+      "tests/r24_midi_features.rs",
+      "tests/r25_portaudio_features.rs",
+      "tests/r26_alsa_features.rs",
+      "tests/r27_pipewire_features.rs",
+      "tests/r28_jack_features.rs",
+      "tests/r29_audio_graph_live_features.rs",
+      "tests/r30_audio_dsp_features.rs",
+      "tests/r31_audio_synth_features.rs",
+      "tests/r32_plugin_clap_features.rs",
+      "tests/r33_plugin_lv2_features.rs",
+      "tests/r34_plugin_vst3_features.rs",
+      "tests/r35_platform_audio_features.rs",
+      "tests/r36_daw_session_features.rs",
+      "tests/relation_exports.rs",
       "tests/reversible-product-focused/Cargo.toml",
-      "xtask/Cargo.toml"
+      "tests/reversible_product.rs",
+      "tests/server_agent_e2e.rs",
+      "tests/server_agent_e2e_support.rs",
+      "tests/server_agent_swarm_e2e.rs",
+      "tests/source_authority.rs",
+      "tests/typescript_notation.rs",
+      "tests/validate_adopt_subtract_composition.rs",
+      "tests/validate_atelier_packs.rs",
+      "tests/validate_cadence_pack.rs",
+      "tests/validate_flock_pack.rs",
+      "tests/validate_garden_pack.rs",
+      "tests/validate_kitchen_pack.rs",
+      "tests/validate_media_reference_packs.rs",
+      "tests/validate_private_observation_pack.rs",
+      "xtask/Cargo.toml",
+      "xtask/src/main.rs"
     ]
   },
   "recipe_book_count": 3,

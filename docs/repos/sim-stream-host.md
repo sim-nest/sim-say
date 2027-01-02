@@ -1,6 +1,6 @@
 # sim-stream-host
 
-Published commit: `b5fd231b57b047692f8cac06f7d238d927c1657b`.
+Published commit: `621a4e88a55bf4e27dcedbc5d1693fed0ad40a64`.
 
 ## Crates
 

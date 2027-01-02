@@ -1,6 +1,6 @@
 # sim-web
 
-Published commit: `b3e8f011cf1deca675bf20a90e04efefaaf2ece1`.
+Published commit: `3e24fed4bc132a098d5576f2c95d96d6724eb1d3`.
 
 ## Crates
 
