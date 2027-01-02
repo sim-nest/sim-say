@@ -1,6 +1,6 @@
 # sim-run
 
-Published commit: `2d9cbfe23aa476d09769de5ddf26e7cc302c40da`.
+Published commit: `e4de790393ecd3c7e09478f2e5c6f7295bd9e17e`.
 
 ## Crates
 
